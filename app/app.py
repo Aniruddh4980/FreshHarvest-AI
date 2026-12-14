@@ -167,8 +167,8 @@ def get_cached_model(path_str: str, architecture: str):
     model, target_layer = load_trained_model(path_str, arch=architecture, device=device)
     return model, target_layer, device
 
-
-weights_file = Path(weights_path)
+ROOT_DIR = Path(__file__).resolve().parents[1]
+weights_file = ROOT_DIR / "app" / weights_path
 if not weights_file.exists():
     st.warning(
         f"Checkpoint `{weights_path}` was not found in the current directory. "
