@@ -4,7 +4,7 @@ A real-time computer vision pipeline built in **PyTorch** to classify fruit fres
 
 ---
 
-Live Link:
+Live Link: https://freshharvest-ai-vis.streamlit.app
 
 ---
 
