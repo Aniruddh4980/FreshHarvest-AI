@@ -17,8 +17,8 @@ Live Link: https://freshharvest-ai-vis.streamlit.app
 | :--- | :---: | :---: | :---: | :---: | :---: |
 | **Baseline Custom CNN** | `67.33%` | — | — | `1.32 ms` | — |
 | **MobileNetV3-Large** | `90.00%` | — | — | `12.06 ms` | — |
-| **EfficientNet-B0** | `93.04%` | — | — | `17.22 ms` (`38.26 ms` bench) | `130.8 FPS` (`7.65 ms/img`) |
-| **EfficientNetV2-S (Winner)** | **`97.08%`** | **`97.71%`** | **`99.12%`** | `51.23 ms` (`78.11 ms` bench) | `28.1 FPS` (`35.64 ms/img`) |
+| **EfficientNet-B0** | `93.04%` | — | — | `17.22 ms` <br>(`38.26 ms` bench) | `130.8 FPS` <br>(`7.65 ms/img`) |
+| **EfficientNetV2-S (Winner)** | **`97.08%`** | **`97.71%`** | **`99.12%`** | `51.23 ms` <br>(`78.11 ms` bench) | `28.1 FPS` <br>(`35.64 ms/img`) |
 
 ### High-Risk Error Audit (`EfficientNetV2-S` on Test Set)
 Evaluated across 2,400 test images (150 per class) with specific focus on high-complaint produce (**Strawberry**, **Tomato**, and **Mango**):
